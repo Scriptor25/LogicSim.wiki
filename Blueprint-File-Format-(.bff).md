@@ -52,7 +52,7 @@ A string works just like an array of bytes, containing the characters encoded in
 | name             | type    | size (in byte) |
 |------------------|---------|----------------|
 | type id = (0, 1) | integer | 4              |
-| uuid             | uuid    | 16             |
+| uuid             | uuid    |                |
 
 ### Others
 
