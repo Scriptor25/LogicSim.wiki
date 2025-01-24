@@ -6,6 +6,6 @@ When right-clicking a node, you get a different context menu: select copy to cop
 
 You can drag accross the screen while holding the left button to select multiple nodes and links at once. When clicking and holding the left mouse button you can drag nodes and links around the workspace.
 
-To rename or delete an input or output pin, simply right click it in the attributes window, opening a context menu where you can select required options. Same with the blueprints. For blueprints you can also change the color, by either using the number input fields as those, use them as a slider or select the colored square to bring up a color selector wheel.
+To rename or delete an input or output pin, simply select it in the attributes window, opening a context menu where you can select required options. Same with the blueprints. For them you can also change the color, by either using the number input fields as those, use them as a slider or select the colored square to bring up a color selector wheel.
 
 Once you are happy with what you've made, you can press create blueprint in the blueprint window. The logic all gets compiled and packed up into a blueprint and now shows up as one in the listing.
