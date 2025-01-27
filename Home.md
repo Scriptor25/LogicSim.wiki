@@ -21,7 +21,7 @@ blueprint, you may first want to rearrange the editor panels. To do so, simply d
 mouse button at the top of the panel. My personal advice is to use the docking feature, but that's up to you. My
 configuration looks something like this:
 
-![Attributes top-left, blueprints bottom-left, node editor right](/images/simple_layout.png "Simple Layout")
+![Attributes top-left, blueprints bottom-left, node editor right](images/simple_layout.png "Simple Layout")
 
 Your view should look similar, except for the blueprint section. That is because I already created some blueprints in
 this project. To create blueprints yourself, first add some inputs and outputs by pressing `Add Input`, or
