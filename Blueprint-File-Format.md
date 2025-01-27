@@ -4,9 +4,9 @@ This section describes the file format used for storing project data in detail. 
 type of each field. Primitives like integers are stored in little endian format, their size can be read from the size
 column.
 
-## Primitives
+# Primitives
 
-### UUID
+## UUID
 
 Every UUID consists of two 8-byte integers, for the least and most significant parts. Most significant first, least
 second.
@@ -16,7 +16,7 @@ second.
 | ms bits | integer | 8              | most-significant bits  |
 | ls bits | integer | 8              | least-significant bits |
 
-### Array
+## Array
 
 Arrays are stored as an integer denoting its number of elements followed by the elements themselves.
 
@@ -28,33 +28,33 @@ Arrays are stored as an integer denoting its number of elements followed by the 
 | ...     |         |                |                    |
 | entry N |         |                | last element       |
 
-### String
+## String
 
 A string works just like an array of bytes, containing the characters encoded in the machines character set.
 
-## Context
+# Context
 
 | name       | type            | size (in byte) | description            |
 |------------|-----------------|----------------|------------------------|
 | registry   | registry        |                | function registry      |
 | blueprints | blueprint array |                | list of all blueprints |
 
-## Registry
+# Registry
 
 | name      | type           | size (in byte) | description           |
 |-----------|----------------|----------------|-----------------------|
 | functions | function array |                | list of all functions |
 
-## Function
+# Function
 
-### Not / And
+## Not / And
 
 | name             | type    | size (in byte) | description        |
 |------------------|---------|----------------|--------------------|
 | type id = (0, 1) | integer | 1              | function type      |
 | uuid             | uuid    |                | function unique id |
 
-### Others
+## Others
 
 | name         | type              | size (in byte) | description          |
 |--------------|-------------------|----------------|----------------------|
@@ -64,14 +64,14 @@ A string works just like an array of bytes, containing the characters encoded in
 | outputs      | uuid array        |                | list of output pins  |
 | instructions | instruction array |                | list of instructions |
 
-## Instruction
+# Instruction
 
 | name    | type    | size (in byte) | description           |
 |---------|---------|----------------|-----------------------|
 | type id | integer | 1              | instruction type      |
 | uuid    | uuid    |                | instruction unique id |
 
-### Get Attribute
+## Get Attribute
 
 | name        | type    | size (in byte) | description           |
 |-------------|---------|----------------|-----------------------|
@@ -79,7 +79,7 @@ A string works just like an array of bytes, containing the characters encoded in
 | uuid        | uuid    |                | instruction unique id |
 | attribute   | uuid    |                | attribute to get      |
 
-### Set Attribute
+## Set Attribute
 
 | name        | type    | size (in byte) | description           |
 |-------------|---------|----------------|-----------------------|
@@ -88,7 +88,7 @@ A string works just like an array of bytes, containing the characters encoded in
 | attribute   | uuid    |                | attribute to set      |
 | value       | uuid    |                | value to get          |
 
-### Get Register
+## Get Register
 
 | name        | type    | size (in byte) | description           |
 |-------------|---------|----------------|-----------------------|
@@ -97,7 +97,7 @@ A string works just like an array of bytes, containing the characters encoded in
 | register    | uuid    |                | register to get       |
 | index       | integer | 4              | index to get at       |
 
-### Set Register
+## Set Register
 
 | name        | type    | size (in byte) | description           |
 |-------------|---------|----------------|-----------------------|
@@ -107,7 +107,7 @@ A string works just like an array of bytes, containing the characters encoded in
 | index       | integer | 4              | index to set at       |
 | value       | uuid    |                | value to get          |
 
-### Call
+## Call
 
 | name        | type       | size (in byte) | description           |
 |-------------|------------|----------------|-----------------------|
@@ -116,7 +116,7 @@ A string works just like an array of bytes, containing the characters encoded in
 | callee      | uuid       |                | function callee       |
 | args        | uuid array |                | list of argument      |
 
-### Get Result
+## Get Result
 
 | name        | type    | size (in byte) | description                        |
 |-------------|---------|----------------|------------------------------------|
@@ -125,7 +125,7 @@ A string works just like an array of bytes, containing the characters encoded in
 | call        | uuid    |                | call instruction to get result for |
 | index       | integer | 4              | index to get at                    |
 
-### Constant
+## Constant
 
 | name        | type    | size (in byte) | description           |
 |-------------|---------|----------------|-----------------------|
@@ -133,7 +133,7 @@ A string works just like an array of bytes, containing the characters encoded in
 | uuid        | uuid    |                | instruction unique id |
 | value       | boolean | 1              | constant value        |
 
-## Blueprint
+# Blueprint
 
 | name       | type         | size (in byte) | description              |
 |------------|--------------|----------------|--------------------------|
