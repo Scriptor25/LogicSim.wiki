@@ -5,7 +5,7 @@
 # Quickstart
 
 If you just want to use the program, you can either download a build from the [release section]() (if I remember to add
-one), or [build it from source](/Build.md). Once you acquired an executable copy of the logic sim, you can get started.
+one), or [build it from source](Build.md). Once you acquired an executable copy of the logic sim, you can get started.
 First things first, create an empty directory. This will be the place where the project files are stored. Next, you want
 to run the program from this directory. For that you can simply execute following piece of shell/batch command:
 
@@ -34,6 +34,6 @@ just created your first own blueprint! You can use it just like any other bluepr
 The project saves automatically when closing the program, or manually by pressing `ctrl+s`. Before saving, it backups
 the old project save, just in case something goes wrong while saving. If anything like this happens you can replace the
 save file with the backup to restore the old contents. You can learn
-more [about the file format](/Blueprint-File-Format.md) if you really want to.
+more [about the file format](Blueprint-File-Format.md) if you really want to.
 
-For a more in depth user guide, take a look at [the how to use guide](/How-To-Use.md).
+For a more in depth user guide, take a look at [the how to use guide](How-To-Use.md).
