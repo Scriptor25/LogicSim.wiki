@@ -51,14 +51,14 @@ A string works just like an array of bytes, containing the characters encoded in
 
 | name             | type    | size (in byte) |
 |------------------|---------|----------------|
-| type id = (0, 1) | integer | 4              |
+| type id = (0, 1) | integer | 1              |
 | uuid             | uuid    |                |
 
 ### Others
 
 | name         | type              | size (in byte) |
 |--------------|-------------------|----------------|
-| type id = 2  | integer           | 4              |
+| type id = 2  | integer           | 1              |
 | uuid         | uuid              |                |
 | inputs       | uuid array        |                |
 | outputs      | uuid array        |                |
@@ -68,14 +68,14 @@ A string works just like an array of bytes, containing the characters encoded in
 
 | name    | type    | size (in byte) |
 |---------|---------|----------------|
-| type id | integer | 4              |
+| type id | integer | 1              |
 | uuid    | uuid    |                |
 
 ### Get Attribute
 
 | name        | type    | size (in byte) |
 |-------------|---------|----------------|
-| type id = 1 | integer | 4              |
+| type id = 1 | integer | 1              |
 | uuid        | uuid    |                |
 | attribute   | uuid    |                |
 
@@ -83,7 +83,7 @@ A string works just like an array of bytes, containing the characters encoded in
 
 | name        | type    | size (in byte) |
 |-------------|---------|----------------|
-| type id = 2 | integer | 4              |
+| type id = 2 | integer | 1              |
 | uuid        | uuid    |                |
 | attribute   | uuid    |                |
 | value       | uuid    |                |
@@ -92,7 +92,7 @@ A string works just like an array of bytes, containing the characters encoded in
 
 | name        | type    | size (in byte) |
 |-------------|---------|----------------|
-| type id = 3 | integer | 4              |
+| type id = 3 | integer | 1              |
 | uuid        | uuid    |                |
 | register    | uuid    |                |
 | index       | integer | 4              |
@@ -101,7 +101,7 @@ A string works just like an array of bytes, containing the characters encoded in
 
 | name        | type    | size (in byte) |
 |-------------|---------|----------------|
-| type id = 4 | integer | 4              |
+| type id = 4 | integer | 1              |
 | uuid        | uuid    |                |
 | register    | uuid    |                |
 | index       | integer | 4              |
@@ -111,7 +111,7 @@ A string works just like an array of bytes, containing the characters encoded in
 
 | name        | type       | size (in byte) |
 |-------------|------------|----------------|
-| type id = 5 | integer    | 4              |
+| type id = 5 | integer    | 1              |
 | uuid        | uuid       |                |
 | callee      | uuid       |                |
 | args        | uuid array |                |
@@ -120,7 +120,7 @@ A string works just like an array of bytes, containing the characters encoded in
 
 | name        | type    | size (in byte) |
 |-------------|---------|----------------|
-| type id = 6 | integer | 4              |
+| type id = 6 | integer | 1              |
 | uuid        | uuid    |                |
 | call        | uuid    |                |
 | index       | integer | 4              |
@@ -129,7 +129,7 @@ A string works just like an array of bytes, containing the characters encoded in
 
 | name        | type    | size (in byte) |
 |-------------|---------|----------------|
-| type id = 7 | integer | 4              |
+| type id = 7 | integer | 1              |
 | uuid        | uuid    |                |
 | value       | boolean | 1              |
 
