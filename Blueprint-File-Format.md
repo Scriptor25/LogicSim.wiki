@@ -11,10 +11,10 @@ column.
 Every UUID consists of two 8-byte integers, for the least and most significant parts. Most significant first, least
 second.
 
-| name    | type    | size (in byte) |
-|---------|---------|----------------|
-| ms bits | integer | 8              |
-| ls bits | integer | 8              |
+| name    | type    | size (in byte) | description |
+|---------|---------|----------------|-------------|
+| ms bits | integer | 8              |             |
+| ls bits | integer | 8              |             |
 
 ### Array
 
